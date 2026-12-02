@@ -13,34 +13,11 @@ The program guides engineers from foundational LLM mechanics (temperature, promp
 
 ---
 
-## 📂 Repository Structure
 
-```text
-.
-├── README.md                      # Global repository documentation
-│
-├── Day-1/
-│   ├── README.md                  # Comprehensive documentation for Day 1
-│   └── task.py                    # Implementation: Prompting, temperature, tokens & grounding
-│
-├── Day-2/
-│   ├── README.md                  # Comprehensive documentation for Day 2
-│   └── task.py                    # Implementation: Few-shot, JSON parsing & memory buffers
-│
-└── Day-3/
-    ├── README.md                  # Comprehensive documentation for Day 3
-    └── task.py                    # Implementation: LCEL chains, automated testing & agent architecture
-```
 
 ---
 
-## 🗓️ Curriculum & Day-by-Day Roadmap
 
-| Day | Topic | Highlights & Practical Implementations | Task Implementation | Documentation |
-| :--- | :--- | :--- | :--- | :--- |
-| **Day 1** | **LLM Foundations & Prompt Engineering** | • Temperature tuning (`0.2` vs `1.2`)<br>• Grounding & hallucination prevention<br>• Statelessness vs. full conversation history<br>• Token efficiency: English (125) vs Telugu (136)<br>• KLG Ancient World OPC domain adaptation | [`Day-1/task.py`](Day-1/task.py) | [**Day-1 Documentation**](Day-1/README.md) |
-| **Day 2** | **Few-Shot, Structured Outputs & State** | • Negative constraint enforcement<br>• Few-shot intent classification (`epigraphy`, `route`, `bug`)<br>• Zero-shot structured JSON extraction<br>• `@log_call` function decorator & tool auditing<br>• Sliding window buffer comparison (`MAX_TURNS=2` vs `MAX_TURNS=8`) | [`Day-2/task.py`](Day-2/task.py) | [**Day-2 Documentation**](Day-2/README.md) |
-| **Day 3** | **LCEL, Automated Evaluation & Agents** | • Declarative chains with LCEL (`prompt \| llm \| parser`)<br>• Multi-turn `MessagesPlaceholder` state management<br>• Automated testing harness (`run_tests`) with 10/10 (100%) pass rate<br>• Prompt iteration benchmarking (`v1` vs `v3`)<br>• Temperature stability testing (`temperature=1.0`)<br>• System architecture: *Plain Code vs Single LLM vs AI Agent* | [`Day-3/task.py`](Day-3/task.py) | [**Day-3 Documentation**](Day-3/README.md) |
 
 ---
 
